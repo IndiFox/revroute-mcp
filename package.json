@@ -69,7 +69,7 @@
     "node": ">=20.0.0"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.0.4",
+    "@modelcontextprotocol/sdk": "^1.30.0",
     "commander": "^14.0.3",
     "zod": "^4.4.3"
   },
